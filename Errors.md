@@ -13,7 +13,8 @@ The archive declaring the element referenced by <path>…
     - ⇨ API: `ctrl.addArchive(…)`, see the [tutorial](https://uniformal.github.io/doc/tutorials/applications/getting-started#iii-a-basic-example-listing-all-theories-of-an-archive)
   - … has not been built before
     - ⇨ MMT shell: `archive add <archive-path>`, `build archiveID scala-bin`, `build archiveID mmt-omdoc`.<br>
-        Where does the archiveID come from? Link to other documentation explaining it, the [tutorial](https://uniformal.github.io/doc/tutorials/applications/getting-started#iii-a-basic-example-listing-all-theories-of-an-archive) has an explanatory comment in the source Code. Maybe expand that as a page on its own?
+        - TODO: Link to document explaining build steps of archives](https://github.com/UniFormal/uniformal.github.io/wiki/Issues#documentation-on-how-to-build-archives-w-or-wo-scala-Sources)
+        - TODO: Link to documentation explaining where the archiveID comes from and which common ones there are (e.g. `MMT/urtheories`, …), the [tutorial](https://uniformal.github.io/doc/tutorials/applications/getting-started#iii-a-basic-example-listing-all-theories-of-an-archive) has an explanatory comment in the source code. Maybe expand that as a page on its own?
     - ⇨ API: TODO???
   - … has been built, but with errors (or errors from transitive dependencies)
      - ⇨ MMT shell: closely inspect the errors, start with the first one!
