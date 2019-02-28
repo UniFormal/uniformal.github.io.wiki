@@ -2,7 +2,9 @@ Solutions are marked by "⇨", optionally also with a target audience:
   - MMT shell: for users of the shell interface, i.e. of `java -jar mmt.jar`
   - API: for users of the API. There's a [quickstart tutorial for API users](https://uniformal.github.io/doc/tutorials/applications/getting-started) if you haven't read that yet.
 
-## "no backend available that is applicable to <path>"
+The "user" and "dev" annotations annotate the most probable target audience.
+
+## user|dev: "no backend available that is applicable to <path>"
 
 Common reasons:
 
@@ -26,7 +28,7 @@ The archive declaring the element referenced by <path>…
      - ⇨ rebuild as above.<br>
        TODO How to be sure which Scala version is in use?
 
-## "invalid object", "semantic object not found"
+## user|dev: "invalid object", "semantic object not found"
 
 The errors looks similar to
 ```
