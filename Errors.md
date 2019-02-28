@@ -25,3 +25,23 @@ The archive declaring the element referenced by <path>…
   - … has been built with another Scala version than the current one
      - ⇨ rebuild as above.<br>
        TODO How to be sure which Scala version is in use?
+
+## "invalid object", "semantic object not found"
+
+The errors looks similar to
+```
+Exception in thread "main" invalid object (semantic object not found): scala://lf.mmt.kwarc.info?NormalizeCurrying
+	at info.kwarc.mmt.api.symbols.RuleConstantInterpreter.$anonfun$createRule$2(RuleConstant.scala:59)
+	at scala.Option.getOrElse(Option.scala:138)
+```
+
+ - ⇨ Ensure you added all necessary extensions, most notably the LF plugin:
+    ```scala
+    import info.kwarc.mmt.lf
+    ctrl.extman.addExtension(new lf.Plugin())
+    ```
+ - ⇨ Ensure you loaded all necessary archives, most notably `MMT/urtheories`, `MitM/Foundation`<br>
+   TODO: Link on how to load archives.
+ - ⇨ Ensure all loaded archives have been built with the same Scala, Java and MMT version you are using<br>
+   ⇨ Clean and rebuild all those archives on the MMT shell (started with the Java you're using) via `build archiveID -scala-bin`, `build archiveID -mmt-omdoc`, `build archiveID scala-bin`, `build archiveID mmt-omdoc`.<br>
+    TODO: Link to page explaining archive building.
