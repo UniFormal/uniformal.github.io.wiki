@@ -6,7 +6,9 @@ The "user" and "dev" annotations annotate the most probable target audience.
 
 ## user|dev: "no backend available that is applicable to <path>"
 
-Common reasons:
+Quick explanation: A [backend](https://uniformal.github.io/apidoc/info/kwarc/mmt/api/backend/Backend.html) is a data structure MMT uses to keep track of everything that has been processed so far (for fast lookup). You can query a backend with an MMT URI to get the actual data structure of the constant/theory/... . Usually, there's multiple backends, one for each archive loaded, that are queried one after the other. If the error above occurs, this means that no backend had any fitting data for that URI.
+
+Common reasons for this error message:
 
 The archive declaring the element referenced by <path>…
 
@@ -27,6 +29,8 @@ The archive declaring the element referenced by <path>…
   - … has been built with another Scala version than the current one
      - ⇨ rebuild as above.<br>
        TODO How to be sure which Scala version is in use?
+
+Alternatively, it is also possible that you are querying for the wrong URI, if you constructed that one separately.
 
 ## user|dev: "invalid object", "semantic object not found"
 
