@@ -19,3 +19,5 @@ lazy val playground = Project(id = "playground", base = file(".")).settings(
 ```
 
 3. You're ready to go!
+
+**Caveat with IntelliJ**: Compiling in IntelliJ and in the SBT Shell (started from your project directory and (!) started from within IntelliJ) are not the same! Even if you have MMT compile in one of them, you need to compile it as well in the other if you want to use your project in the other. When creating a new run configuration based on an SBT Task from within IntelliJ, be sure to **uncheck** "SBT shell"
