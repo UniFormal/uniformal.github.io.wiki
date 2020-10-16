@@ -2,7 +2,7 @@ MMT as a Scala/JVM project has several dependencies on external JVM libraries an
 
 The main dependencies are stored in the repository as unmanaged JARs in [deploy/lib][1]. Some other dependencies, notably of the frameit-mmt subproject are given in [src/build.sbt](https://github.com/UniFormal/MMT/blob/master/src/build.sbt) (for some specific sample lines from the current commit at time of writing, for instance, see [here](https://github.com/UniFormal/MMT/blob/514b7a613ec276f30d350fba73738433ab155de2/src/build.sbt#L385-L406)). And yet some other dependencies are dynamically pulled from MMT archives (e.g. computation or typing rules provided by those archives) or expected to be present in the environment in which mmt.jar is used.
 
-Below is a rough elaboration on the main dependencies of MMT's core (mmt-api and mmt-lf) and what they are used for. It was contributed by Florian on 2020-10-16 (he said "I've never tracked this formally,  but the following should be mostly right").
+Below is a rough elaboration on the main dependencies of MMT's core (mmt-api and mmt-lf) and what they are used for. It was contributed by [Florian](https://github.com/florian-rabe) on 2020-10-16 (he said "I've never tracked this formally, but the following should be mostly right").
 
 Concerning the scala-* libraries in [deploy/lib][1]:
 
