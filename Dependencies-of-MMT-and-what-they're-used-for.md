@@ -6,7 +6,7 @@ Below is a rough elaboration on the main dependencies of MMT's core (mmt-api and
 
 Concerning the scala-* libraries in [deploy/lib][1]:
 
-- scala-parser-combinators: only used for parsing MMT shell commands.
+- scala-parser-combinators: only used for parsing MMT shell commands (and also used by mmt-imps)
 - scala-reflect: probably only a few peripheral features (like parsing PVS XML)
 - scala-compiler: scala-bin target, escaping to Scala shell from within MMT shell
 - scala-xml: any use of XML like the OMDoc
