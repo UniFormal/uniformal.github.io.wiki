@@ -32,6 +32,38 @@ The archive declaring the element referenced by <path>…
 
 Alternatively, it is also possible that you are querying for the wrong URI, if you constructed that one separately.
 
+## user|dev: typechecking of constant fails
+
+### general tips
+
+Here are some tips if typechecking of a constant fails *and* none of the error messages tell you anything related to {`"X not found"`, "Y unbound in context"`}. If you *do* have such error messages, be sure to check the next section out *in addition*.
+
+The tips are ordered from the (most frequent problems and easiest solutions) to (less frequent and more elaborate solutions).
+
+1. Read your constant declaration again. Should it really typecheck?
+2. Have you perhaps mixed up meta-levels/notations?
+
+  - For example, in the setting `tp: prop, tm: tp -> type` with `A: tp` the constant declaration `c: A` fails. That's because it needs to be `c: tm A`. On the meta-level of the object logic being formalized here, of course `A` is the type. But on the meta-levels above (including the ones for LF and MMT), `A` is not an inhabitable type, but only `tm A` is.
+
+3. Read the error messages precisely. Start at the first one. For constants with simple terms (as their type or definienis), you might go through the individual judgements MMT determinde to be checked and see whether they match what you, as a human, would think, too. For more complex terms, this is probably hopeless to go through.
+
+4. Try cleaning and rebuilding the caches:
+
+  - `build <archive> -mmt-omdoc [<optional specific file relative to soure>]`
+  - `build <archive> mmt-omdoc [<optional specific file relative to soure>]`
+
+  For example, if you work with the `MitM/Foundation` in the source file `source/dir/test.mmt` and you *suspect* the erroneous caches/problems have only been introduced by that file, it suffices to run:
+
+  - `build MitM/Foundation -mmt-omdoc dir/test.mmt`
+  - `build MitM/Foundation mmt-omdoc dir/test.mmt`
+
+### "X not declared in context"
+
+1. Do you bind a variable with name "X"? E.g. do you have `[X] ...` in your constant declaration where `[.]` is LF's lambda?
+   
+   - If so, verify that you have *not* declared any other symbol (incl. constants) in the reachable scope with the same name `X`. Bound variable names must not clash with symbol names due to bug [UniFormal/MMT#543](https://github.com/UniFormal/MMT/issues/543).
+   - Even if you have none such symbol declaration with the same name, you might have had one in the past and the caches might still contain it. Clean the caches and rebuild as outlined in the previous section, point 4.
+
 ## user|dev: "invalid object", "semantic object not found"
 
 The errors looks similar to
