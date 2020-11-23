@@ -33,9 +33,11 @@ There are some subtle patterns to follow and pitfalls to watch out for when crea
     // E.g. then add a constant
     ctrl.add(Constant(...))
 
-    // We're done with adding childre, now close the theory
+    // We're done with adding children, now close the theory
     ctrl.endAdd(thy)
     ```
+
+  - Background info: pairs of begin/end functions are a general theme within the MMT code base. They appear in the MMTStructureChecker, the Elaborator, and the Library. The end functions mostly are only applicable on `ContainerElement[_]`s
 - **use Include.assignment(...) for includes in views.** Using the normal `Include(...)` apply methods does not work for includes in views since they set the `isImplicit` flag to `true`. But includes with `isImplicit == true` throw errors in views (because it doesn't make sense there).
 
 - **watch out for names of assignments in views.** If you have a view `v: S -> T` and `c` is a constant in `S` (i.e. its path is `...?S?c`), then an assignment `c := E` in `v` is a FinalConstant with name `LocalName(mpath to ?S) / LocalName(<local name of c>)` (often pretty-printed as `[...?S]?c`). And if you got another constant `d` from `R`, which is included into `S`, then the name of an assignment to it in `v` looks like `LocalName(mpath to ?R) / <local name of c>`
