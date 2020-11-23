@@ -6,7 +6,7 @@ But there are some scenarios where you want to construct MMT content (e.g. theor
 - [CRUD](https://en.wikipedia.org/wiki/Create,_read,_update_and_delete) interfaces using MMT as a knowledge database: these interfaces might contain commands to create new constants and make them known to MMT. Examples include the [FrameIT MMT Server](https://github.com/UniFormal/MMT/tree/devel/src/frameit-mmt), mmt-glf, mmt-interviews.
 - Unit tests feeding algorithms sample MMT content as input
 
-There are some rules to follow and pitfalls to watch out for when creating MMT content programmatically. This page documents them.
+There are some subtle patterns to follow and pitfalls to watch out for when creating MMT content programmatically. Ignoring them can lead you to time-consuming debugging journeys. Hence, this page documents those patterns.
 
 - **use `ctrl.add(...)` for almost anything.** It is the central method content needs to go through for being made known throughout all of MMT. For instance, when having a theory `val thy : Theory` and creating a new constant `val c = new FinalConstant(...)`, you might be tempted to just do `thy.add(c)`. Do *not* do this. Instead, do `ctrl.add(c)`. This adds `c` to `thy`, too, and possibly does more. If you only call `thy.add(c)` yourself, you risk getting into an inconsistent change management state of MMT.
 
