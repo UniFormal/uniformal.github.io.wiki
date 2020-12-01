@@ -4,6 +4,18 @@ Solutions are marked by "⇨", optionally also with a target audience:
 
 The "user" and "dev" annotations annotate the most probable target audience.
 
+## user: errors when using archives that *should* work
+
+When you as an end user are advised to use a specific set of archives, which some developer confirmed to work, but these archives do not work for you, then here is a general check list:
+
+- For every archive:
+
+  - Does `git status` show a clean working directory?
+  - Is the archive `git pull`ed at the version the developer advised you to use? Often in fast development cycles, developers advise you to always favor the devel branch (where existent) over the master branch of archives.
+  - After `git pull`ing, does `git status` show a clean working directory? (just to be sure you didn't introduce anything else by accident)
+
+- Are you using the mmt.jar the developer advised you to use? If they advise you to use "the latest devel one", you can ask them if the latest one from [the UniFormal/MMT CI](https://github.com/UniFormal/MMT/actions?query=branch%3Adevel+event%3Apush+is%3Acompleted) suffices.
+
 ## user|dev: "no backend available that is applicable to <path>"
 
 Quick explanation: A [backend](https://uniformal.github.io/apidoc/info/kwarc/mmt/api/backend/Backend.html) is a data structure MMT uses to keep track of everything that has been processed so far (for fast lookup). You can query a backend with an MMT URI to get the actual data structure of the constant/theory/... . Usually, there's multiple backends, one for each archive loaded, that are queried one after the other. If the error above occurs, this means that no backend had any fitting data for that URI.
