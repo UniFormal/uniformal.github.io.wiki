@@ -1,11 +1,11 @@
 # Common Patterns of writing MMT theories and views
 
-## Include/Structure Patterns
+## Expressing views and assignments
 
 Consider the theories below. The goal is to map `a = u` and `b = v` *somehow*. We discuss several options in the following.
 
 ```mmt
-theory R = ❚
+theory R = // ... ❙ ❚
 
 theory S =
   include ?R ❙
@@ -87,5 +87,31 @@ theory T =
   realize ?S ❙
   a = s ❙
   b = t ❙
+❚
+```
+
+## "Union in View Codomain" Pattern
+
+Imagine you want to do a `view v : ?S -> (?T union ?SomeMoreCodomain)`. That isn't possible in MMT (yet).
+Instead you can do:
+
+```
+theory SomeMoreCodomain = // ... ❙ ❚
+
+theory S =
+  include ?R ❙
+  a ❙
+  b ❙
+❚
+
+theory T =  
+  u ❙
+  v ❙
+
+  include ?SomeMoreCodomain ❙
+
+  realize ?S ❙
+  a = u ❙
+  b = v ❙
 ❚
 ```
