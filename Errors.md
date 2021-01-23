@@ -44,6 +44,18 @@ The archive declaring the element referenced by <path>…
 
 Alternatively, it is also possible that you are querying for the wrong URI, if you constructed that one separately.
 
+## dev: Scala match error even though you are sure you are handling that case
+
+Perhaps you are missing an `OMS` as below?
+
+```scala
+case OMBIND(Lambda.path, boundCtx, t) => ???
+```
+
+```scala
+case OMBIND(OMS(Lambda.path), boundCtx, t) => ???
+```
+
 ## user|dev: typechecking of constant fails
 
 ### general tips
