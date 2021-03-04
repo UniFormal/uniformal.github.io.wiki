@@ -22,5 +22,5 @@
   * `S` being a generalization of `T` (compositionally so, see [Navid Roux's B.Sc. thesis "Refactoring of Theory Graphs in
 Knowledge Representation Systems", Sects. 2 and 3](https://gl.kwarc.info/supervision/BSc-archive/-/blob/master/2019/Roux_Navid.pdf))
   * `T` implementing `S` *via* `v`
-* MMT theories, views, and pushouts behave like *storing*, *relating*, and *combining* knowledge. (source: ["FrameIT: Detangling Knowledge Management
+* MMT theories, views, and pushouts allow *storing*, *relating*, and *combining* knowledge. (source: ["FrameIT: Detangling Knowledge Management
 from Game Design in Serious Games", Sect. 2](https://kwarc.info/people/mkohlhase/papers/cicm20-frameit.pdf))
