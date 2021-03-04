@@ -5,7 +5,7 @@
 * [MMT allows rapid prototyping of formal systems](https://arxiv.org/abs/1910.10850)
 * MMT allows formalizing knowledge declaratively and modularly with an open-world assumption in mind.
 * MMT theories represent knowledge... (in parentheses: inductive datatypes as found e.g. in Coq represent knowledge...)
-  * declaratively (inductively]
+  * declaratively (inductively)
   * modularly (monolithicially)
   * with an open-world assumption (closed-world assumption)
 * MMT views represent knowledge
