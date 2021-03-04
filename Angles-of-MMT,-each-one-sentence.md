@@ -19,3 +19,5 @@ Rules: Every item should be at most 2 sentences long. Items should be comprehens
   * special cases of meta theorems (e.g. soundness)
   * `S` being more general than `T` (compositionally, so, see Navid's bsc thesis)
   * `T` implementing `S` *via* `v`
+* MMT theories, views, and pushouts behave like *storing*, *relating*, and *combining* knowledge. (source: ["FrameIT: Detangling Knowledge Management
+from Game Design in Serious Games", Sect. 2](https://kwarc.info/people/mkohlhase/papers/cicm20-frameit.pdf))
