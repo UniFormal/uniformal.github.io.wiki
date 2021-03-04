@@ -1,3 +1,5 @@
+Rules: Every item should be at most 2 sentences long. Items should be comprehensible independently from each other.
+
 * [MMT is a scalable module system for formalizing knowledge.](https://arxiv.org/abs/1105.0548)
 * MMT/LF induces a module system over LF.
 * MMT is a foundation-independent framework for representing declarative languages such as logics, type theories, set theories.
