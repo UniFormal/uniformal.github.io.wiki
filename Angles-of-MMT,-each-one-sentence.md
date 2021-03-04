@@ -1,4 +1,6 @@
-Rules: Every item should be at most 2 sentences long. Items should be comprehensible independently from each other.
+**Guidelines:** every item should be at most 2 sentences long; items should be comprehensible independently from each other; link to relevant papers or theses of appropriate (mention the paper name in case the site ever goes down; except for arxiv, that probably never goes down)
+
+# Angles of MMT
 
 * [MMT is a scalable module system for formalizing knowledge.](https://arxiv.org/abs/1105.0548)
 * MMT/LF induces a module system over LF.
