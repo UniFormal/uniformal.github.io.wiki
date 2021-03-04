@@ -17,7 +17,7 @@ Rules: Every item should be at most 2 sentences long. Items should be comprehens
 * MMT views `v: S -> T` may represent
   * compositional language translations from S-terms to T-terms
   * special cases of meta theorems (e.g. soundness)
-  * `S` being a generalization of `T` (compositionally so, see [Navid Roux's BSc. thesis "Refactoring of Theory Graphs in
+  * `S` being a generalization of `T` (compositionally so, see [Navid Roux's B.Sc. thesis "Refactoring of Theory Graphs in
 Knowledge Representation Systems", Sects. 2 and 3](https://gl.kwarc.info/supervision/BSc-archive/-/blob/master/2019/Roux_Navid.pdf))
   * `T` implementing `S` *via* `v`
 * MMT theories, views, and pushouts behave like *storing*, *relating*, and *combining* knowledge. (source: ["FrameIT: Detangling Knowledge Management
