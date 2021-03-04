@@ -1,6 +1,19 @@
 * [MMT is a scalable module system for formalizing knowledge.](https://arxiv.org/abs/1105.0548)
 * MMT/LF induces a module system over LF.
 * MMT is a foundation-independent framework for representing declarative languages such as logics, type theories, set theories.
-* MMT allows formalizing knowledge declaratively and modularly with an open-world assumption in mind.
 * The MMT API implements complex algorithms generically for any language in the framework.
 * [MMT allows rapid prototyping of formal systems](https://arxiv.org/abs/1910.10850)
+* MMT allows formalizing knowledge declaratively and modularly with an open-world assumption in mind.
+* MMT theories represent knowledge... (in parentheses: inductive datatypes as found e.g. in Coq represent knowledge...)
+  * declaratively (inductively]
+  * modularly (monolithicially)
+  * with an open-world assumption (closed-world assumption)
+* MMT views represent knowledge
+  * declaratively
+  * modularly
+  * with a somewhat closed-world assumption (due to compositionality)
+* MMT views `v: S -> T` may represent
+  * compositional language translations from S-terms to T-terms
+  * special cases of meta theorems (e.g. soundness)
+  * `S` being more general than `T` (compositionally, so, see Navid's bsc thesis)
+  * `T` implementing `S` *via* `v`
